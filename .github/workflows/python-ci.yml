@@ -12,15 +12,15 @@ jobs:
       - name: Checkout repository code
         uses: actions/checkout@v4
 
-    steps:
+    #steps:
       - name: Checkout repository code
         uses: actions/checkout@v4
         with:
           python-version: "3.11"
 
-    steps:
+    #steps:
       - name: Checkout repository code
         run: python app.py
-    steps:
+    #steps:
       - name: Checkout repository code
         run: python -m unittest test_app.py      
